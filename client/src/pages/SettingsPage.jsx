@@ -42,11 +42,6 @@ export default function SettingsPage() {
 
     const navigate = useNavigate();
 
-    // const handleBack = () => {
-    //     navigate("-1"); 
-    //     console.log("Navigating back to /chatbot");
-    // };
-
     const handleCancel = () => {
         setIsEditing(false);
     }

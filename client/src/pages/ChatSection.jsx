@@ -163,7 +163,7 @@ export default function Chatbot() {
 
           } catch (e) {
             console.log(e);
-            
+
           }
 
         }
@@ -363,10 +363,10 @@ export default function Chatbot() {
       label: "Settings",
       action: () =>
 
-        (onclick = () => {
-          navigate("/settings");
-          setUserMenuOpen(false);
-        }),
+      (onclick = () => {
+        navigate("/settings");
+        setUserMenuOpen(false);
+      }),
 
     },
   ];
@@ -383,7 +383,7 @@ export default function Chatbot() {
       />
 
 
-     
+
       {/* controls */}
       <div className="flex bg-[#212121] justify-between items-center p-3 border-b border-white/20 text-white">
         <button
@@ -431,9 +431,8 @@ export default function Chatbot() {
                     <FiChevronDown
                       size={16}
 
-                      className={`transform transition-transform duration-200 ${
-                        openContexts ? "rotate-180" : ""
-                      }`}
+                      className={`transform transition-transform duration-200 ${openContexts ? "rotate-180" : ""
+                        }`}
 
                     />
                   </button>
@@ -451,11 +450,10 @@ export default function Chatbot() {
               <div
                 key={i}
                 className={`whitespace-pre-wrap break-words p-4 rounded-2xl backdrop-blur-sm transition-all duration-200
-          ${
-            msg.role === "user"
-              ? "self-end bg-blue-500/20 border border-blue-400/30"
-              : "self-start bg-white/10 border border-white/20"
-          }
+          ${msg.role === "user"
+                    ? "self-end bg-blue-500/20 border border-blue-400/30"
+                    : "self-start bg-white/10 border border-white/20"
+                  }
               max-w-[90%] sm:max-w-[80%] md:max-w-[70%] lg:max-w-[65%] xl:max-w-[55%]
              `}
               >
@@ -709,9 +707,8 @@ export default function Chatbot() {
                   conversations.map((conv) => (
                     <div
                       key={conv._id}
-                      className={`group flex items-center justify-between w-full px-2 py-1 rounded hover:bg-white/20 ${
-                        activeConversation === conv._id ? "bg-white/10" : ""
-                      }`}
+                      className={`group flex items-center justify-between w-full px-2 py-1 rounded hover:bg-white/20 ${activeConversation === conv._id ? "bg-white/10" : ""
+                        }`}
                     >
                       {/* Chat Title Button */}
                       <button
