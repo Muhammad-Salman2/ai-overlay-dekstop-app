@@ -47,7 +47,7 @@ export default function DropdownMenu({ items = [] }) {
 
       {/* Dropdown Panel */}
       <div
-        className={`absolute z-50 right-0 mt-2 w-48 cursor-pointer rounded-md bg-red-800 shadow-lg ring-1 ring-white/10 p-1 transition-all duration-200 ease-in-out
+        className={`absolute z-50 right-0 mt-2 w-48 cursor-pointer rounded-md shadow-lg ring-1 ring-white/10 p-1 transition-all duration-200 ease-in-out
           ${isOpen
             ? "opacity-100 scale-100"
             : "opacity-0 scale-95"
