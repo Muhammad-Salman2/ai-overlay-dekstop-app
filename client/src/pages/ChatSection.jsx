@@ -2,7 +2,6 @@ import { useState, useRef, useEffect } from "react";
 import {
   FiX,
   FiCopy,
-  FiArrowUpCircle,
   FiTrash2,
   FiUser,
   FiCheck,
@@ -11,7 +10,7 @@ import {
 import { MdOutlineArrowUpward } from "react-icons/md";
 import { TbPlayerStopFilled } from "react-icons/tb";
 import { BiConversation } from "react-icons/bi";
-import { LogOut, Plus, Settings } from "lucide-react";
+import { Plus, Settings } from "lucide-react";
 import Topbar from "../components/Topbar";
 import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
@@ -146,7 +145,7 @@ export default function Chatbot() {
     if (!isStreaming && shouldAutoScroll.current) {
       const timer = setTimeout(() => {
         messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
-      }, 50); // chhota delay to prevent instant scroll during user scroll
+      }, 50); 
       return () => clearTimeout(timer);
     }
   }, [messages, isStreaming]);
@@ -163,7 +162,7 @@ export default function Chatbot() {
 
           } catch (e) {
             console.log(e);
-
+            
           }
 
         }
@@ -363,10 +362,10 @@ export default function Chatbot() {
       label: "Settings",
       action: () =>
 
-      (onclick = () => {
-        navigate("/settings");
-        setUserMenuOpen(false);
-      }),
+        (onclick = () => {
+          navigate("/settings");
+          setUserMenuOpen(false);
+        }),
 
     },
   ];
@@ -383,7 +382,7 @@ export default function Chatbot() {
       />
 
 
-
+     
       {/* controls */}
       <div className="flex bg-[#212121] justify-between items-center p-3 border-b border-white/20 text-white">
         <button
@@ -431,8 +430,9 @@ export default function Chatbot() {
                     <FiChevronDown
                       size={16}
 
-                      className={`transform transition-transform duration-200 ${openContexts ? "rotate-180" : ""
-                        }`}
+                      className={`transform transition-transform duration-200 ${
+                        openContexts ? "rotate-180" : ""
+                      }`}
 
                     />
                   </button>
@@ -450,10 +450,11 @@ export default function Chatbot() {
               <div
                 key={i}
                 className={`whitespace-pre-wrap break-words p-4 rounded-2xl backdrop-blur-sm transition-all duration-200
-          ${msg.role === "user"
-                    ? "self-end bg-blue-500/20 border border-blue-400/30"
-                    : "self-start bg-white/10 border border-white/20"
-                  }
+          ${
+            msg.role === "user"
+              ? "self-end bg-blue-500/20 border border-blue-400/30"
+              : "self-start bg-white/10 border border-white/20"
+          }
               max-w-[90%] sm:max-w-[80%] md:max-w-[70%] lg:max-w-[65%] xl:max-w-[55%]
              `}
               >
@@ -707,8 +708,9 @@ export default function Chatbot() {
                   conversations.map((conv) => (
                     <div
                       key={conv._id}
-                      className={`group flex items-center justify-between w-full px-2 py-1 rounded hover:bg-white/20 ${activeConversation === conv._id ? "bg-white/10" : ""
-                        }`}
+                      className={`group flex items-center justify-between w-full px-2 py-1 rounded hover:bg-white/20 ${
+                        activeConversation === conv._id ? "bg-white/10" : ""
+                      }`}
                     >
                       {/* Chat Title Button */}
                       <button
